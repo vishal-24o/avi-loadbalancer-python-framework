@@ -1,0 +1,4 @@
+base_url: https://semantic-brandea-banao-dc049ed0.koyeb.app
+
+endpoints:
+  virtualservice: /api/virtualservice
